@@ -3,7 +3,8 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: home
-
-[link]({{ '/about' | relative_url }})
+title: Apples
+permalink: /apples/
 ---
-[link]({{ '/about' | relative_url }})
+apples are my favorite kind of fruit
+
